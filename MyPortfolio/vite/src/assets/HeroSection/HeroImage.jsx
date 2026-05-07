@@ -1,0 +1,1 @@
+export const HeroImage="https://ik.imagekit.io/opzxy97kk/ChatGPT_Image_May_3__2026__06_57_54_PM-removebg-preview.png"

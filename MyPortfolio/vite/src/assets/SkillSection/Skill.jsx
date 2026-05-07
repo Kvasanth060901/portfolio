@@ -1,0 +1,6 @@
+export const Html="https://ik.imagekit.io/opzxy97kk/html-5.png"
+export const Css="https://ik.imagekit.io/opzxy97kk/css-3.png"
+export const Reactjs="https://ik.imagekit.io/opzxy97kk/react.png"
+export const Js="https://ik.imagekit.io/opzxy97kk/js.png"
+export const Bootstrap="https://ik.imagekit.io/opzxy97kk/icons8-bootstrap-logo-512.png"
+export const Tailwind="https://ik.imagekit.io/opzxy97kk/icons8-tailwind-css-512.png"

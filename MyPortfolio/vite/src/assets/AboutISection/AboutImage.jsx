@@ -1,0 +1,1 @@
+export const AboutImage="https://ik.imagekit.io/opzxy97kk/person-playing-3d-video-games-device.jpg"
